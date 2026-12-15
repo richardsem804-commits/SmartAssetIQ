@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build output (if you add tooling later)
+node_modules/
+dist/
+build/
+
+# Secrets and local config: never commit API keys
+.env
+.env.*
+*.pem
+
+# Logs and temp files
+*.log
+*.tmp
